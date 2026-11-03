@@ -16,6 +16,7 @@ I graduated with a B.Tech from <a href="http://www.nits.ac.in/">National Institu
 
 
 #### Recent News
++ (November 2026): Heartiest congratulations to Conor O'Sullivan from our lab, who successfully (and superbly!) defended his PhD thesis titled 'Automated Coastline Detection with Deep Learning: Benchmarks, Sub-pixel Precision and Interpretability in an Irish Context' on <a href="https://bsky.app/profile/soumyabratadev.bsky.social/post/3mzeewwlmqc2a">2 Nov 2026</a>.
 + (September 2026): Welcome to Yukun Li and Keyu Liu who starts their PhD in our lab from September 2026. 
 + (August 2026): Congratulations to Menatalla AbdelAzim from our lab, who successfully defended her PhD thesis on machine learning models for rainfall prediction in Ireland on <a href="https://bsky.app/profile/soumyabratadev.bsky.social/post/3mtlss3eov22j">21 Aug 2026</a>.
 + (July 2026): Gave an invited talk, Seeing and Predicting Air Pollution with Deep Neural Networks, at the 1st IEEE International Conference on Instrumentation (INSTCon 2026), NIT Rourkela, India on <a href="https://bsky.app/profile/soumyabratadev.bsky.social/post/3muzfkrweuk2c">24 July 2026</a>.

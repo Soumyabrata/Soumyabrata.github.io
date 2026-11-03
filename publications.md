@@ -498,6 +498,8 @@ Featured in H. Godrich, <a href="http://ieeexplore.ieee.org/document/7814327/">S
 
 
 ## Technical Reports
++ Conor O'Sullivan, Automated Coastline Detection with Deep Learning: Benchmarks, Sub-pixel Precision and Interpretability in an Irish Context, Doctoral Thesis, University College Dublin, Ireland, November 2026. (<a href="https://bsky.app/profile/soumyabratadev.bsky.social/post/3mzeewwlmqc2a">My 5th PhD graduate</a>)
+
 + Menatalla AbdelAzim, Advancing Rainfall Prediction in Ireland through Machine Learning Models, Doctoral Thesis, University College Dublin, Ireland, August 2026. (<a href="https://bsky.app/profile/soumyabratadev.bsky.social/post/3mtlss3eov22j">My 4th PhD graduate</a>)
 
 + Prasanjit Dey, Monitoring and Short-term Forecasting of Atmospheric Air Pollutants Using Deep Neural Networks, Doctoral Thesis, Technological University Dublin, Ireland, June 2026. [<a href="https://soumyabratadev.wordpress.com/wp-content/uploads/2026/08/prasanjit-dey-thesis.pdf">Thesis</a>]  (<a href="https://bsky.app/profile/soumyabratadev.bsky.social/post/3mte6m3u6n22p">My 3rd PhD graduate</a>)
